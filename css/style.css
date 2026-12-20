@@ -1,0 +1,46 @@
+.caai-rank {
+  display: inline-block;
+  height: 18.35px;
+  font-size: 12px;
+  font-weight: bold;
+  white-space: nowrap;
+  text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.25);
+  color: #ffffff;
+  border-radius: 9px;
+  padding: 1px 8px;
+  margin-left: 5px;
+  margin-right: 5px;
+}
+
+.caai-t1 { background-color: #bd4c64; }  
+
+.caai-t2 { background-color: #7e5498; }  
+
+.caai-t3 { background-color: #48649e; }  
+
+.caai-e { background-color: #23848a; }  
+
+.caai-p { background-color: #bec407; }  
+
+.caai-none { background-color: #898b8b; }
+
+.caai-tooltip {
+  display: inline-block;
+  position: relative;
+}
+
+.caai-tooltip .caai-tooltiptext {
+  visibility: hidden;
+  background-color: #007bff;
+  border-radius: 6px;
+  padding: 5px 5px;
+  bottom: 100%;
+  left: 50%;
+  position: absolute;
+  z-index: 980624;
+  margin-left: -60px;
+}
+
+.caai-tooltip:hover .caai-tooltiptext {
+  visibility: visible;
+}
