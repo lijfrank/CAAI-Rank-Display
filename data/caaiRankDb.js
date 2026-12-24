@@ -176,7 +176,7 @@ caai.rankDb = {
     "/natmachintell": "/natmachintell/natmachintell",
     "/journals/pnas": "/journals/pnas/pnas",
     "/journals/pieee": "/journals/pieee/pieee",
-    "/journal/11432": "/journal/11432/11432",
+    "/journals/chinaf": "/journals/chinaf/chinaf",
     "/journals/csur": "/journals/csur/csur",
     "/journals/tist": "/journals/tist/tist",
     "/journal/10462": "/journal/10462/10462",

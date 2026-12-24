@@ -176,7 +176,7 @@ caai.rankUrl = {
   "/natmachintell/natmachintell": "T1",
   "/journals/pnas/pnas": "T1",
   "/journals/pieee/pieee": "T1",
-  "/journal/11432/11432": "T1",
+  "/journals/chinaf/chinaf": "T1",
   "/journals/csur/csur": "T2",
   "/journals/tist/tist": "T2",
   "/journal/10462/10462": "T2",

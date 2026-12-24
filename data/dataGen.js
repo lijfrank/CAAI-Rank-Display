@@ -177,7 +177,7 @@ const caaiRankList =
   "T1\tNMI\tNature Machine Intelligence\t/natmachintell\t/natmachintell/natmachintell\n" +
   "T1\tPNAS\tProceedings of the National Academy of Sciences\t/journals/pnas\t/journals/pnas/pnas\n" +
   "T1\tProc. IEEE\tProceedings of the IEEE\t/journals/pieee\t/journals/pieee/pieee\n" +
-  "T1\tSCIS\tScience China Information Sciences\t/journal/11432\t/journal/11432/11432\n" +
+  "T1\tSCIS\tScience China Information Sciences\t/journals/chinaf\t/journals/chinaf/chinaf\n" +
   "T2\tCSUR\tACM Computing Surveys\t/journals/csur\t/journals/csur/csur\n" +
   "T2\tTIST\tACM Transactions on Intelligent Systems and Technology\t/journals/tist\t/journals/tist/tist\n" +
   "T2\t\tArtificial Intelligence Review\t/journal/10462\t/journal/10462/10462\n" +
@@ -256,7 +256,7 @@ const caaiRankList =
   "T3\t\tConnection Science\t/journals/connection\t/journals/connection/connection\n" +
   "T3\tEAAI\tEngineering Applications of Artificial Intelligence\t/journals/eaai\t/journals/eaai/eaai\n" +
   "T3\t\tGIScience & Remote Sensing\t/journals/tgrs20\t/journals/tgrs20/tgrs20\n" +
-  "T3\tTCBB\tIEEE/ACM Transactions on Computational Biology and Bioinformatics\t/journals/tcbb\t/journals/tcbb/tcbb\n" +
+  "T3\tTCBB\tIEEE Transactions on Computational Biology and Bioinformatics\t/journals/tcbb\t/journals/tcbb/tcbb\n" +
   "T3\t\tIEEE Internet of  Things Journal\tieee-iotj.org\tieee-iotj.org/ieee-iotj.org\n" +
   "T3\tJ-STARS\tIEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing\t/journals/staeors\t/journals/staeors/staeors\n" +
   "T3\tTBME\tIEEE Transactions on Biomedical Engineering\t/journals/tbe\t/journals/tbe/tbe\n" +
@@ -314,7 +314,7 @@ const caaiRankList =
   "T3\tTVC\tThe Visual Computer\t/journals/vc\t/journals/vc/vc\n" +
   "T3\t\tVisual Intelligence\t/journal/44267\t/journal/44267/44267\n" +
   "T1\tCL\tComputational Linguistics\t/journals/coling\t/journals/coling/coling\n" +
-  "T1\tTASLP\tIEEE/ACM Transactions on Audio, Speech and Language Processing\t/journals/taslp\t/journals/taslp/taslp\n" +
+  "T1\tTASLP\tIEEE Transactions on Audio, Speech and Language Processing\t/journals/taslp\t/journals/taslp/taslp\n" +
   "T2\t\tSpeech Communication\t/journals/speech\t/journals/speech/speech\n" +
   "T2\tTACL\tTransactions of the Association for Computational Linguistics\t/journals/tacl\t/journals/tacl/tacl\n" +
   "T3\tTALLIP\tACM Transactions on Asian and Low-Resource Language Information Processing\t/journals/talip\t/journals/talip/talip\n" +

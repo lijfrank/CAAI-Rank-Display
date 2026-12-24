@@ -175,7 +175,7 @@ caai.rankAbbrName = {
     "/natmachintell/natmachintell": "NMI",
     "/journals/pnas/pnas": "PNAS",
     "/journals/pieee/pieee": "Proc. IEEE",
-    "/journal/11432/11432": "SCIS",
+    "/journals/chinaf/chinaf": "SCIS",
     "/journals/csur/csur": "CSUR",
     "/journals/tist/tist": "TIST",
     "/journal/2097-194X/2097-194X": "CAAI AIR",
